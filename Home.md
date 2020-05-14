@@ -17,7 +17,7 @@ git config --global core.autocrlf input
 ### Fork:
   * Sign in to [GitHub](https://github.com/)
   * Go to [mozilla/pdf.js](https://github.com/mozilla/pdf.js)
-  * Click the **Fork** button up top
+  * Click the **[Fork]** button up top
 
 ### Clone:
 ```
@@ -32,6 +32,15 @@ git submodule update
 npm install
 ```
 
+### Add upstream repository:
+```
+git remote add upstream git://github.com/mozilla/pdf.js.git
+```
+
+### Periodically fetch:
+```
+git fetch upstream
+```
 
 ## References
   - [mozilla/pdf.js](https://github.com/mozilla/pdf.js)
